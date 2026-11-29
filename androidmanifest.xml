@@ -1,0 +1,9 @@
+Foto2ISO
+ ├── README.md
+ ├── settings.gradle.kts
+ ├── build.gradle.kts
+ └── app
+      ├── build.gradle.kts
+      └── src
+           └── main
+                └── AndroidManifest.xml
